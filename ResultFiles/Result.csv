@@ -1,0 +1,26 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1784918134339,285,HTTP Request,200,OK,JTLFileAssignment 1-1,text,true,,28741,136,1,1,https://jsonplaceholder.typicode.com/posts,281,0,194
+1784918134625,91,HTTP Request,200,OK,JTLFileAssignment 1-1,text,true,,28741,136,1,1,https://jsonplaceholder.typicode.com/posts,80,0,0
+1784918134716,91,HTTP Request,200,OK,JTLFileAssignment 1-1,text,true,,28741,136,1,1,https://jsonplaceholder.typicode.com/posts,83,0,0
+1784918134808,91,HTTP Request,200,OK,JTLFileAssignment 1-1,text,true,,28741,136,1,1,https://jsonplaceholder.typicode.com/posts,85,0,0
+1784918134900,90,HTTP Request,200,OK,JTLFileAssignment 1-1,text,true,,28741,136,1,1,https://jsonplaceholder.typicode.com/posts,81,0,0
+1784918135346,259,HTTP Request,200,OK,JTLFileAssignment 1-2,text,true,,28741,136,1,1,https://jsonplaceholder.typicode.com/posts,253,0,174
+1784918135606,84,HTTP Request,200,OK,JTLFileAssignment 1-2,text,true,,28741,136,1,1,https://jsonplaceholder.typicode.com/posts,75,0,0
+1784918135691,84,HTTP Request,200,OK,JTLFileAssignment 1-2,text,true,,28741,136,1,1,https://jsonplaceholder.typicode.com/posts,78,0,0
+1784918135775,82,HTTP Request,200,OK,JTLFileAssignment 1-2,text,true,,28741,136,1,1,https://jsonplaceholder.typicode.com/posts,73,0,0
+1784918135857,86,HTTP Request,200,OK,JTLFileAssignment 1-2,text,true,,28741,136,1,1,https://jsonplaceholder.typicode.com/posts,76,0,0
+1784918136343,267,HTTP Request,200,OK,JTLFileAssignment 1-3,text,true,,28741,136,1,1,https://jsonplaceholder.typicode.com/posts,261,0,178
+1784918136611,90,HTTP Request,200,OK,JTLFileAssignment 1-3,text,true,,28741,136,1,1,https://jsonplaceholder.typicode.com/posts,79,0,0
+1784918136705,88,HTTP Request,200,OK,JTLFileAssignment 1-3,text,true,,28741,136,1,1,https://jsonplaceholder.typicode.com/posts,79,0,0
+1784918136793,89,HTTP Request,200,OK,JTLFileAssignment 1-3,text,true,,28741,136,1,1,https://jsonplaceholder.typicode.com/posts,80,0,0
+1784918136883,87,HTTP Request,200,OK,JTLFileAssignment 1-3,text,true,,28741,136,1,1,https://jsonplaceholder.typicode.com/posts,78,0,0
+1784918137341,275,HTTP Request,200,OK,JTLFileAssignment 1-4,text,true,,28741,136,1,1,https://jsonplaceholder.typicode.com/posts,268,0,188
+1784918137617,90,HTTP Request,200,OK,JTLFileAssignment 1-4,text,true,,28741,136,1,1,https://jsonplaceholder.typicode.com/posts,80,0,0
+1784918137707,88,HTTP Request,200,OK,JTLFileAssignment 1-4,text,true,,28741,136,1,1,https://jsonplaceholder.typicode.com/posts,80,0,0
+1784918137795,87,HTTP Request,200,OK,JTLFileAssignment 1-4,text,true,,28741,136,1,1,https://jsonplaceholder.typicode.com/posts,79,0,0
+1784918137883,178,HTTP Request,200,OK,JTLFileAssignment 1-4,text,true,,28741,136,1,1,https://jsonplaceholder.typicode.com/posts,82,0,0
+1784918138340,275,HTTP Request,200,OK,JTLFileAssignment 1-5,text,true,,28741,136,1,1,https://jsonplaceholder.typicode.com/posts,271,0,185
+1784918138616,91,HTTP Request,200,OK,JTLFileAssignment 1-5,text,true,,28741,136,1,1,https://jsonplaceholder.typicode.com/posts,84,0,0
+1784918138708,93,HTTP Request,200,OK,JTLFileAssignment 1-5,text,true,,28741,136,1,1,https://jsonplaceholder.typicode.com/posts,86,0,0
+1784918138802,89,HTTP Request,200,OK,JTLFileAssignment 1-5,text,true,,28741,136,1,1,https://jsonplaceholder.typicode.com/posts,81,0,0
+1784918138892,92,HTTP Request,200,OK,JTLFileAssignment 1-5,text,true,,28741,136,1,1,https://jsonplaceholder.typicode.com/posts,82,0,0
